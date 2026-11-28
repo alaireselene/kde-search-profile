@@ -1,6 +1,8 @@
 # KDE Search Profile
 
-[Xem video demo](demo.mp4) · Chỉ mục trước và sau khi dọn, cùng kết quả tìm tên và nội dung.
+Chỉ mục trước và sau khi dọn, cùng kết quả tìm tên và nội dung.
+
+https://github.com/user-attachments/assets/915f1a78-148f-429f-b43e-ccef83196153
 
 Profile giới hạn chỉ mục Baloo vào Documents, Downloads, Pictures và Videos, theo vị trí do hệ thống khai báo. Nó bỏ qua các thư mục `work` hiện có trong `Documents/Codex` và tên cache phổ biến. KRunner dành truy vấn như `20/11` cho lịch và máy tính. [Trình cài và rollback](install.sh)
 
